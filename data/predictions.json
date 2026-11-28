@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T07:44:07.912Z",
+  "generatedAt": "2026-11-28T16:52:06.292Z",
   "sources": {
     "nflNextGame": "The Odds API (h2h)",
     "nflFutures": "ESPN futures (auto-discovered; de-vigged)",
@@ -19,12 +19,12 @@
     {
       "sport": "NFL",
       "team": "HOUSTON TEXANS",
-      "impliedNextGameWinProb": 0.7382516177504179
+      "impliedNextGameWinProb": 0.7383859683042214
     },
     {
       "sport": "NFL",
       "team": "BALTIMORE RAVENS",
-      "impliedNextGameWinProb": 0.2617483822495819
+      "impliedNextGameWinProb": 0.2616140316957785
     },
     {
       "sport": "NFL",
@@ -39,12 +39,12 @@
     {
       "sport": "NFL",
       "team": "INDIANAPOLIS COLTS",
-      "impliedNextGameWinProb": 0.3000344301805125
+      "impliedNextGameWinProb": 0.3020042097556512
     },
     {
       "sport": "NFL",
       "team": "NEW YORK GIANTS",
-      "impliedNextGameWinProb": 0.6999655698194875
+      "impliedNextGameWinProb": 0.6979957902443489
     },
     {
       "sport": "NFL",
@@ -59,12 +59,12 @@
     {
       "sport": "NFL",
       "team": "MIAMI DOLPHINS",
-      "impliedNextGameWinProb": 0.3078351791979088
+      "impliedNextGameWinProb": 0.30692417519471304
     },
     {
       "sport": "NFL",
       "team": "NEW YORK JETS",
-      "impliedNextGameWinProb": 0.6921648208020912
+      "impliedNextGameWinProb": 0.693075824805287
     },
     {
       "sport": "NFL",
