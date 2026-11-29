@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T22:47:40.683Z",
+  "generatedAt": "2026-11-29T03:45:15.000Z",
   "sources": {
     "nflNextGame": "The Odds API (h2h)",
     "nflFutures": "ESPN futures (auto-discovered; de-vigged)",
@@ -19,17 +19,17 @@
     {
       "sport": "NFL",
       "team": "HOUSTON TEXANS",
-      "impliedNextGameWinProb": 0.7390446870941363
+      "impliedNextGameWinProb": 0.7369226063016213
     },
     {
       "sport": "NFL",
       "team": "BALTIMORE RAVENS",
-      "impliedNextGameWinProb": 0.26095531290586366
+      "impliedNextGameWinProb": 0.2630773936983787
     },
     {
       "sport": "NFL",
       "team": "CINCINNATI BENGALS",
-      "impliedNextGameWinProb": 0.6907800182918863
+      "impliedNextGameWinProb": 0.693753945370481
     },
     {
       "sport": "NFL",
@@ -39,12 +39,12 @@
     {
       "sport": "NFL",
       "team": "INDIANAPOLIS COLTS",
-      "impliedNextGameWinProb": 0.3085346775595341
+      "impliedNextGameWinProb": 0.31062477938581007
     },
     {
       "sport": "NFL",
       "team": "NEW YORK GIANTS",
-      "impliedNextGameWinProb": 0.6914653224404658
+      "impliedNextGameWinProb": 0.6893752206141899
     },
     {
       "sport": "NFL",
@@ -54,17 +54,17 @@
     {
       "sport": "NFL",
       "team": "TENNESSEE TITANS",
-      "impliedNextGameWinProb": 0.32918291033495106
+      "impliedNextGameWinProb": 0.33023116181326934
     },
     {
       "sport": "NFL",
       "team": "MIAMI DOLPHINS",
-      "impliedNextGameWinProb": 0.30692417519471304
+      "impliedNextGameWinProb": 0.31083715294241604
     },
     {
       "sport": "NFL",
       "team": "NEW YORK JETS",
-      "impliedNextGameWinProb": 0.693075824805287
+      "impliedNextGameWinProb": 0.6891628470575839
     },
     {
       "sport": "NFL",
@@ -84,12 +84,12 @@
     {
       "sport": "NFL",
       "team": "WASHINGTON COMMANDERS",
-      "impliedNextGameWinProb": 0.6708170896650489
+      "impliedNextGameWinProb": 0.6697688381867308
     },
     {
       "sport": "NFL",
       "team": "SAN FRANCISCO 49ERS",
-      "impliedNextGameWinProb": 0.47701647875108416
+      "impliedNextGameWinProb": 0.477967655339488
     },
     {
       "sport": "NFL",
@@ -99,12 +99,12 @@
     {
       "sport": "NFL",
       "team": "CLEVELAND BROWNS",
-      "impliedNextGameWinProb": 0.30921998170811377
+      "impliedNextGameWinProb": 0.30624605462951904
     },
     {
       "sport": "NFL",
       "team": "LAS VEGAS RAIDERS",
-      "impliedNextGameWinProb": 0.32321729927633647
+      "impliedNextGameWinProb": 0.28859488025186464
     },
     {
       "sport": "NFL",
