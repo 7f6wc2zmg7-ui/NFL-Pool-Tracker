@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T03:25:46.003Z",
+  "generatedAt": "2026-11-30T15:22:48.738Z",
   "sources": {
     "nflNextGame": "The Odds API (h2h)",
     "nflFutures": "ESPN futures (auto-discovered; de-vigged)",
@@ -8,23 +8,13 @@
   "nflNextGame": [
     {
       "sport": "NFL",
-      "team": "CLEVELAND BROWNS",
-      "impliedNextGameWinProb": 0.6566682428404021
-    },
-    {
-      "sport": "NFL",
-      "team": "LAS VEGAS RAIDERS",
-      "impliedNextGameWinProb": 0.3433317571595979
-    },
-    {
-      "sport": "NFL",
       "team": "TAMPA BAY BUCCANEERS",
-      "impliedNextGameWinProb": 0.7276035073533798
+      "impliedNextGameWinProb": 0.737315845549065
     },
     {
       "sport": "NFL",
       "team": "CAROLINA PANTHERS",
-      "impliedNextGameWinProb": 0.3139013452914798
+      "impliedNextGameWinProb": 0.3099083369707551
     },
     {
       "sport": "NFL",
@@ -39,267 +29,277 @@
     {
       "sport": "NFL",
       "team": "ATLANTA FALCONS",
-      "impliedNextGameWinProb": 0.33479268606747364
+      "impliedNextGameWinProb": 0.3406009096927118
     },
     {
       "sport": "NFL",
       "team": "DETROIT LIONS",
-      "impliedNextGameWinProb": 0.6652073139325264
+      "impliedNextGameWinProb": 0.6593990903072883
     },
     {
       "sport": "NFL",
       "team": "CHICAGO BEARS",
-      "impliedNextGameWinProb": 0.6169108459542216
+      "impliedNextGameWinProb": 0.6201815586024836
     },
     {
       "sport": "NFL",
       "team": "JACKSONVILLE JAGUARS",
-      "impliedNextGameWinProb": 0.38308915404577853
+      "impliedNextGameWinProb": 0.3798184413975163
+    },
+    {
+      "sport": "NFL",
+      "team": "CLEVELAND BROWNS",
+      "impliedNextGameWinProb": 0.23218006334731708
+    },
+    {
+      "sport": "NFL",
+      "team": "CINCINNATI BENGALS",
+      "impliedNextGameWinProb": 0.767819936652683
     },
     {
       "sport": "NFL",
       "team": "DENVER BRONCOS",
-      "impliedNextGameWinProb": 0.8896283070930043
+      "impliedNextGameWinProb": 0.8856325947105075
     },
     {
       "sport": "NFL",
       "team": "MIAMI DOLPHINS",
-      "impliedNextGameWinProb": 0.1103716929069956
+      "impliedNextGameWinProb": 0.11436740528949249
     },
     {
       "sport": "NFL",
       "team": "NEW ORLEANS SAINTS",
-      "impliedNextGameWinProb": 0.2922330770832209
+      "impliedNextGameWinProb": 0.28620323380148704
     },
     {
       "sport": "NFL",
       "team": "GREEN BAY PACKERS",
-      "impliedNextGameWinProb": 0.7077669229167792
+      "impliedNextGameWinProb": 0.7137967661985128
     },
     {
       "sport": "NFL",
       "team": "LOS ANGELES CHARGERS",
-      "impliedNextGameWinProb": 0.27239649264662025
+      "impliedNextGameWinProb": 0.262684154450935
     },
     {
       "sport": "NFL",
       "team": "NEW YORK GIANTS",
-      "impliedNextGameWinProb": 0.2993939098897354
+      "impliedNextGameWinProb": 0.3101454354301734
     },
     {
       "sport": "NFL",
       "team": "SAN FRANCISCO 49ERS",
-      "impliedNextGameWinProb": 0.7006060901102646
+      "impliedNextGameWinProb": 0.6898545645698265
     },
     {
       "sport": "NFL",
       "team": "TENNESSEE TITANS",
-      "impliedNextGameWinProb": 0.2957690786872281
+      "impliedNextGameWinProb": 0.2993939098897354
     },
     {
       "sport": "NFL",
       "team": "WASHINGTON COMMANDERS",
-      "impliedNextGameWinProb": 0.7042309213127719
+      "impliedNextGameWinProb": 0.7006060901102646
     },
     {
       "sport": "NFL",
       "team": "ARIZONA CARDINALS",
-      "impliedNextGameWinProb": 0.3859390021317209
+      "impliedNextGameWinProb": 0.381213370957239
     },
     {
       "sport": "NFL",
       "team": "PHILADELPHIA EAGLES",
-      "impliedNextGameWinProb": 0.6140609978682792
+      "impliedNextGameWinProb": 0.618786629042761
     },
     {
       "sport": "NFL",
       "team": "NEW ENGLAND PATRIOTS",
-      "impliedNextGameWinProb": 0.1749242405577866
+      "impliedNextGameWinProb": 0.1817644971407984
     },
     {
       "sport": "NFL",
       "team": "BUFFALO BILLS",
-      "impliedNextGameWinProb": 0.8250757594422135
+      "impliedNextGameWinProb": 0.8182355028592015
     },
     {
       "sport": "NFL",
       "team": "MINNESOTA VIKINGS",
-      "impliedNextGameWinProb": 0.6860986547085202
+      "impliedNextGameWinProb": 0.6900916630292449
     },
     {
       "sport": "NFL",
       "team": "PITTSBURGH STEELERS",
-      "impliedNextGameWinProb": 0.4040310934955603
+      "impliedNextGameWinProb": 0.4126459112731009
     },
     {
       "sport": "NFL",
       "team": "HOUSTON TEXANS",
-      "impliedNextGameWinProb": 0.5959689065044398
+      "impliedNextGameWinProb": 0.5873540887268991
     },
     {
       "sport": "NFL",
       "team": "SEATTLE SEAHAWKS",
-      "impliedNextGameWinProb": 0.7214213762200841
+      "impliedNextGameWinProb": 0.7189858006427227
     },
     {
       "sport": "NFL",
       "team": "DALLAS COWBOYS",
-      "impliedNextGameWinProb": 0.278578623779916
+      "impliedNextGameWinProb": 0.28101419935727734
     }
   ],
   "nflFutures": {
     "SAN FRANCISCO 49ERS": {
-      "sb": 0.16435349879456104,
-      "reach_sb": 0.3412909604226872,
+      "sb": 0.164446797710677,
+      "reach_sb": 0.32920543177705125,
       "div": 0.9489826905557242
     },
     "BUFFALO BILLS": {
-      "sb": 0.14674419535228664,
-      "reach_sb": 0.2988839577171728
+      "sb": 0.14682749795596162,
+      "reach_sb": 0.2790775527939714
     },
     "CHICAGO BEARS": {
-      "sb": 0.09130749933031168,
-      "reach_sb": 0.14211131794649595,
+      "sb": 0.09135933206148722,
+      "reach_sb": 0.15562438593096967,
       "div": 0.4307731975309537
     },
     "KANSAS CITY CHIEFS": {
-      "sb": 0.07826357085455286,
+      "sb": 0.07830799890984619,
       "div": 0.4976367319378798,
-      "reach_sb": 0.17870114524563596
+      "reach_sb": 0.17302808273226228
     },
     "CINCINNATI BENGALS": {
-      "sb": 0.07826357085455286,
-      "div": 0.8104311705384618,
-      "reach_sb": 0.15865989531154595
+      "sb": 0.07830799890984619,
+      "div": 0.8445459886662107,
+      "reach_sb": 0.17302808273226228
     },
     "JACKSONVILLE JAGUARS": {
-      "sb": 0.07826357085455286,
+      "sb": 0.07830799890984619,
       "div": 0.9128630705394192,
-      "reach_sb": 0.18452835650364585
+      "reach_sb": 0.18023758617943986
     },
     "LOS ANGELES RAMS": {
-      "sb": 0.06321288415175425,
-      "reach_sb": 0.11558387192981673,
+      "sb": 0.06324876835026039,
+      "reach_sb": 0.11412454968271109,
       "div": 0.0382629820832068
     },
     "DENVER BRONCOS": {
-      "sb": 0.048339264351341484,
+      "sb": 0.04836670520902264,
       "div": 0.4976367319378798,
-      "reach_sb": 0.08007834338837462
+      "reach_sb": 0.08651404136613114
     },
     "SEATTLE SEAHAWKS": {
-      "sb": 0.0432509207354108,
-      "reach_sb": 0.08668790394736255,
+      "sb": 0.0432754730817571,
+      "reach_sb": 0.08559341226203332,
       "div": 0.012754327361068933
     },
     "MINNESOTA VIKINGS": {
-      "sb": 0.0432509207354108,
-      "reach_sb": 0.08101673266108649,
+      "sb": 0.0432754730817571,
+      "reach_sb": 0.07999384323554515,
       "div": 0.31936633610053466
     },
     "DETROIT LIONS": {
-      "sb": 0.04108837469864026,
-      "reach_sb": 0.08668790394736255,
+      "sb": 0.04111169942766925,
+      "reach_sb": 0.08559341226203332,
       "div": 0.24372694070830275
     },
     "HOUSTON TEXANS": {
-      "sb": 0.02004310960909281,
+      "sb": 0.021082922783420128,
       "div": 0.08713692946058092,
-      "reach_sb": 0.036905671300729165
+      "reach_sb": 0.04220197139811275
     },
     "NEW YORK GIANTS": {
-      "sb": 0.016113088117113827,
-      "reach_sb": 0.036119959978067724,
+      "sb": 0.017874651925073586,
+      "reach_sb": 0.040758767743825385,
       "div": 0.7421333430116503
     },
     "TAMPA BAY BUCCANEERS": {
-      "sb": 0.012451022635951594,
-      "reach_sb": 0.0247679725563893,
-      "div": 0.3185265252741194
+      "sb": 0.012458090735657349,
+      "reach_sb": 0.024455260646295232,
+      "div": 0.32356829250362484
     },
     "GREEN BAY PACKERS": {
-      "sb": 0.011574190055955003,
-      "reach_sb": 0.021671975986840637,
+      "sb": 0.011580760402160353,
+      "reach_sb": 0.02139835306550833,
       "div": 0.006133525660208944
     },
     "CAROLINA PANTHERS": {
-      "sb": 0.011574190055955003,
-      "reach_sb": 0.024079973318711815,
-      "div": 0.5368855221124426
-    },
-    "NEW ENGLAND PATRIOTS": {
-      "sb": 0.009030412021679179,
-      "div": 1,
-      "reach_sb": 0.013915253113389687
+      "sb": 0.011580760402160353,
+      "reach_sb": 0.023775947850564808,
+      "div": 0.5295551580364409
     },
     "PITTSBURGH STEELERS": {
-      "sb": 0.009030412021679179,
-      "div": 0.08831621730226828,
-      "reach_sb": 0.022941363240993808
+      "sb": 0.009673341041804529,
+      "div": 0.10438208848683503,
+      "reach_sb": 0.024718297533180323
+    },
+    "NEW ENGLAND PATRIOTS": {
+      "sb": 0.009035538335751483,
+      "div": 1,
+      "reach_sb": 0.015729825702932933
     },
     "WASHINGTON COMMANDERS": {
-      "sb": 0.007403310756511758,
-      "reach_sb": 0.012938493126472021,
+      "sb": 0.007407513410390856,
+      "reach_sb": 0.012775136158512435,
       "div": 0.19326389140928393
     },
     "DALLAS COWBOYS": {
-      "sb": 0.006791466892337233,
-      "reach_sb": 0.011875055335255142,
+      "sb": 0.005445258202340298,
+      "reach_sb": 0.011725124967401824,
       "div": 0.05153703770914238
     },
     "CLEVELAND BROWNS": {
-      "sb": 0.006791466892337233,
-      "div": 0.09668301683616737,
-      "reach_sb": 0.011627814245435217
+      "sb": 0.004090716360962114,
+      "div": 0.04645002937664159,
+      "reach_sb": 0.011851238543305633
     },
     "ATLANTA FALCONS": {
-      "sb": 0.0032739740795729288,
-      "reach_sb": 0.009526143290918962,
-      "div": 0.09137528603823224
+      "sb": 0.003275832623718665,
+      "reach_sb": 0.009405869479344322,
+      "div": 0.09282161118285803
     },
     "BALTIMORE RAVENS": {
-      "sb": 0.001640254478987635,
-      "div": 0.004569595323102438,
-      "reach_sb": 0.003522118007953406
+      "sb": 0.0016411856058949799,
+      "div": 0.004621893470312596,
+      "reach_sb": 0.002874220643393061
     },
     "NEW ORLEANS SAINTS": {
-      "sb": 0.0011722788787058562,
-      "reach_sb": 0.0021091947432448307,
-      "div": 0.053212666575205826
+      "sb": 0.001172944348863602,
+      "reach_sb": 0.002082564775231954,
+      "div": 0.05405493827707615
     },
     "LAS VEGAS RAIDERS": {
-      "sb": 0.001025926958767547,
+      "sb": 0.0010948521818287416,
       "div": 0.0047265361242403775,
-      "reach_sb": 0.0017647202493072162
+      "reach_sb": 0.002104964510124845
     },
     "PHILADELPHIA EAGLES": {
-      "sb": 0.0008209465474253798,
-      "reach_sb": 0.0018022433253089927,
+      "sb": 0.0008214125759774076,
+      "reach_sb": 0.001779488820416493,
       "div": 0.01306572786992342
     },
     "LOS ANGELES CHARGERS": {
-      "sb": 0.0008209465474253798,
-      "reach_sb": 0.0016942723351632152
+      "sb": 0.0008214125759774076,
+      "reach_sb": 0.001726827172976669
     },
     "INDIANAPOLIS COLTS": {
-      "sb": 0.0008209465474253798,
-      "reach_sb": 0.0016942723351632152
+      "sb": 0.0008214125759774076,
+      "reach_sb": 0.001726827172976669
     },
     "TENNESSEE TITANS": {
-      "sb": 0.0008209465474253798,
-      "reach_sb": 0.0016942723351632152
+      "sb": 0.0008214125759774076,
+      "reach_sb": 0.001726827172976669
     },
     "NEW YORK JETS": {
-      "sb": 0.0008209465474253798,
-      "reach_sb": 0.0016942723351632152
+      "sb": 0.0008214125759774076,
+      "reach_sb": 0.001726827172976669
     },
     "MIAMI DOLPHINS": {
-      "sb": 0.0008209465474253798,
-      "reach_sb": 0.0016942723351632152
+      "sb": 0.0008214125759774076,
+      "reach_sb": 0.001726827172976669
     },
     "ARIZONA CARDINALS": {
-      "sb": 0.0008209465474253798,
-      "reach_sb": 0.0017302974839792922
+      "sb": 0.0008214125759774076,
+      "reach_sb": 0.001708451342555555
     }
   },
   "nflCurrentOU": {
@@ -314,7 +314,7 @@
     "GREEN BAY PACKERS": 21,
     "LOS ANGELES RAMS": 18,
     "FOUR TEAMS": 17,
-    "NEW ENGLAND PATRIOTS": 12,
+    "NEW ENGLAND PATRIOTS": 2026,
     "PREDICTION MARKET APPS": 221
   }
 }
