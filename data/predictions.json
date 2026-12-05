@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T22:30:04.816Z",
+  "generatedAt": "2026-12-05T04:20:00.591Z",
   "sources": {
     "nflNextGame": "The Odds API (h2h)",
     "nflFutures": "ESPN futures (auto-discovered; de-vigged)",
@@ -14,7 +14,7 @@
     {
       "sport": "NFL",
       "team": "DETROIT LIONS",
-      "impliedNextGameWinProb": 0.8563801554840925
+      "impliedNextGameWinProb": 0.8556609459759541
     },
     {
       "sport": "NFL",
@@ -24,7 +24,7 @@
     {
       "sport": "NFL",
       "team": "JACKSONVILLE JAGUARS",
-      "impliedNextGameWinProb": 0.7336564799737443
+      "impliedNextGameWinProb": 0.7263200053400974
     },
     {
       "sport": "NFL",
@@ -59,17 +59,17 @@
     {
       "sport": "NFL",
       "team": "NEW YORK GIANTS",
-      "impliedNextGameWinProb": 0.2685615892678163
+      "impliedNextGameWinProb": 0.2691114172772105
     },
     {
       "sport": "NFL",
       "team": "SAN FRANCISCO 49ERS",
-      "impliedNextGameWinProb": 0.737315845549065
+      "impliedNextGameWinProb": 0.7197459405410733
     },
     {
       "sport": "NFL",
       "team": "TENNESSEE TITANS",
-      "impliedNextGameWinProb": 0.14361984451590745
+      "impliedNextGameWinProb": 0.14433905402404595
     },
     {
       "sport": "NFL",
@@ -79,7 +79,7 @@
     {
       "sport": "NFL",
       "team": "ARIZONA CARDINALS",
-      "impliedNextGameWinProb": 0.35358219336888475
+      "impliedNextGameWinProb": 0.3752492914873517
     },
     {
       "sport": "NFL",
@@ -119,7 +119,7 @@
     {
       "sport": "NFL",
       "team": "PITTSBURGH STEELERS",
-      "impliedNextGameWinProb": 0.26634352002625566
+      "impliedNextGameWinProb": 0.27367999465990256
     },
     {
       "sport": "NFL",
@@ -129,12 +129,12 @@
     {
       "sport": "NFL",
       "team": "SEATTLE SEAHAWKS",
-      "impliedNextGameWinProb": 0.7314384107321837
+      "impliedNextGameWinProb": 0.7308885827227894
     },
     {
       "sport": "NFL",
       "team": "DALLAS COWBOYS",
-      "impliedNextGameWinProb": 0.28349455733731527
+      "impliedNextGameWinProb": 0.28272101033295066
     },
     {
       "sport": "NFL",
