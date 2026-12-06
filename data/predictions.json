@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T03:17:56.469Z",
+  "generatedAt": "2026-12-06T12:01:10.118Z",
   "sources": {
     "nflNextGame": "The Odds API (h2h)",
     "nflFutures": "ESPN futures (auto-discovered; de-vigged)",
@@ -24,7 +24,7 @@
     {
       "sport": "NFL",
       "team": "JACKSONVILLE JAGUARS",
-      "impliedNextGameWinProb": 0.7261631371393756
+      "impliedNextGameWinProb": 0.7263200053400974
     },
     {
       "sport": "NFL",
@@ -64,7 +64,7 @@
     {
       "sport": "NFL",
       "team": "SAN FRANCISCO 49ERS",
-      "impliedNextGameWinProb": 0.7535529887688295
+      "impliedNextGameWinProb": 0.7572365165759525
     },
     {
       "sport": "NFL",
@@ -79,7 +79,7 @@
     {
       "sport": "NFL",
       "team": "ARIZONA CARDINALS",
-      "impliedNextGameWinProb": 0.355638745905475
+      "impliedNextGameWinProb": 0.3508292327319118
     },
     {
       "sport": "NFL",
@@ -119,7 +119,7 @@
     {
       "sport": "NFL",
       "team": "PITTSBURGH STEELERS",
-      "impliedNextGameWinProb": 0.2738368628606244
+      "impliedNextGameWinProb": 0.27367999465990256
     },
     {
       "sport": "NFL",
@@ -134,7 +134,7 @@
     {
       "sport": "NFL",
       "team": "DALLAS COWBOYS",
-      "impliedNextGameWinProb": 0.2633522028058085
+      "impliedNextGameWinProb": 0.262684154450935
     },
     {
       "sport": "NFL",
