@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T01:18:41.227Z",
+  "generatedAt": "2026-12-09T14:47:30.438Z",
   "sources": {
     "nflNextGame": "The Odds API (h2h)",
     "nflFutures": "ESPN futures (auto-discovered; de-vigged)",
@@ -74,7 +74,7 @@
     {
       "sport": "NFL",
       "team": "DENVER BRONCOS",
-      "impliedNextGameWinProb": 0.6571490374215877
+      "impliedNextGameWinProb": 0.6568201563857515
     },
     {
       "sport": "NFL",
@@ -109,17 +109,17 @@
     {
       "sport": "NFL",
       "team": "LAS VEGAS RAIDERS",
-      "impliedNextGameWinProb": 0.3428509625784123
+      "impliedNextGameWinProb": 0.3431798436142485
     },
     {
       "sport": "NFL",
       "team": "LOS ANGELES CHARGERS",
-      "impliedNextGameWinProb": 0.12461740271097506
+      "impliedNextGameWinProb": 0.12480499219968799
     },
     {
       "sport": "NFL",
       "team": "SAN FRANCISCO 49ERS",
-      "impliedNextGameWinProb": 0.8753825972890249
+      "impliedNextGameWinProb": 0.8751950078003121
     },
     {
       "sport": "NFL",
