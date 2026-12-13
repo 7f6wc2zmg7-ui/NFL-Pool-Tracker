@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T22:04:37.248Z",
+  "generatedAt": "2026-12-13T09:39:34.898Z",
   "sources": {
     "nflNextGame": "The Odds API (h2h)",
     "nflFutures": "ESPN futures (auto-discovered; de-vigged)",
@@ -54,7 +54,7 @@
     {
       "sport": "NFL",
       "team": "KANSAS CITY CHIEFS",
-      "impliedNextGameWinProb": 0.7936755989889024
+      "impliedNextGameWinProb": 0.7941466034189565
     },
     {
       "sport": "NFL",
@@ -64,7 +64,7 @@
     {
       "sport": "NFL",
       "team": "DENVER BRONCOS",
-      "impliedNextGameWinProb": 0.6545350525898869
+      "impliedNextGameWinProb": 0.6553465194388953
     },
     {
       "sport": "NFL",
@@ -84,7 +84,7 @@
     {
       "sport": "NFL",
       "team": "HOUSTON TEXANS",
-      "impliedNextGameWinProb": 0.48338207923424614
+      "impliedNextGameWinProb": 0.48239204120262363
     },
     {
       "sport": "NFL",
@@ -99,17 +99,17 @@
     {
       "sport": "NFL",
       "team": "LAS VEGAS RAIDERS",
-      "impliedNextGameWinProb": 0.3454649474101131
+      "impliedNextGameWinProb": 0.3446534805611047
     },
     {
       "sport": "NFL",
       "team": "LOS ANGELES CHARGERS",
-      "impliedNextGameWinProb": 0.12149917627677101
+      "impliedNextGameWinProb": 0.12166981329976924
     },
     {
       "sport": "NFL",
       "team": "SAN FRANCISCO 49ERS",
-      "impliedNextGameWinProb": 0.878500823723229
+      "impliedNextGameWinProb": 0.8783301867002307
     },
     {
       "sport": "NFL",
@@ -139,7 +139,7 @@
     {
       "sport": "NFL",
       "team": "JACKSONVILLE JAGUARS",
-      "impliedNextGameWinProb": 0.5166179207657537
+      "impliedNextGameWinProb": 0.5176079587973764
     },
     {
       "sport": "NFL",
@@ -164,7 +164,7 @@
     {
       "sport": "NFL",
       "team": "NEW ENGLAND PATRIOTS",
-      "impliedNextGameWinProb": 0.20632440101109759
+      "impliedNextGameWinProb": 0.2058533965810436
     }
   ],
   "nflFutures": {
@@ -303,7 +303,6 @@
     "GREEN BAY PACKERS": 21,
     "LOS ANGELES RAMS": 18,
     "FOUR TEAMS": 17,
-    "NEW ENGLAND PATRIOTS": 14,
-    "PREDICTION MARKET APPS": 221
+    "NEW ENGLAND PATRIOTS": 221
   }
 }
