@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:58:49.673Z",
+  "generatedAt": "2026-12-16T17:57:01.697Z",
   "sources": {
     "nflNextGame": "The Odds API (h2h)",
     "nflFutures": "ESPN futures (auto-discovered; de-vigged)",
@@ -9,7 +9,7 @@
     {
       "sport": "NFL",
       "team": "LOS ANGELES CHARGERS",
-      "impliedNextGameWinProb": 0.6145420260114804
+      "impliedNextGameWinProb": 0.6126207051426006
     },
     {
       "sport": "NFL",
@@ -24,7 +24,7 @@
     {
       "sport": "NFL",
       "team": "SEATTLE SEAHAWKS",
-      "impliedNextGameWinProb": 0.6711047709621176
+      "impliedNextGameWinProb": 0.6708170896650489
     },
     {
       "sport": "NFL",
@@ -44,7 +44,7 @@
     {
       "sport": "NFL",
       "team": "ATLANTA FALCONS",
-      "impliedNextGameWinProb": 0.3681662295743393
+      "impliedNextGameWinProb": 0.36686449803420734
     },
     {
       "sport": "NFL",
@@ -64,7 +64,7 @@
     {
       "sport": "NFL",
       "team": "CINCINNATI BENGALS",
-      "impliedNextGameWinProb": 0.7945557267591167
+      "impliedNextGameWinProb": 0.7946151436626135
     },
     {
       "sport": "NFL",
@@ -84,7 +84,7 @@
     {
       "sport": "NFL",
       "team": "MIAMI DOLPHINS",
-      "impliedNextGameWinProb": 0.3854579739885194
+      "impliedNextGameWinProb": 0.3873792948573995
     },
     {
       "sport": "NFL",
@@ -104,12 +104,12 @@
     {
       "sport": "NFL",
       "team": "INDIANAPOLIS COLTS",
-      "impliedNextGameWinProb": 0.20544427324088343
+      "impliedNextGameWinProb": 0.20538485633738643
     },
     {
       "sport": "NFL",
       "team": "TAMPA BAY BUCCANEERS",
-      "impliedNextGameWinProb": 0.6318337704256606
+      "impliedNextGameWinProb": 0.6331355019657927
     },
     {
       "sport": "NFL",
@@ -129,7 +129,7 @@
     {
       "sport": "NFL",
       "team": "LOS ANGELES RAMS",
-      "impliedNextGameWinProb": 0.3288952290378824
+      "impliedNextGameWinProb": 0.32918291033495106
     },
     {
       "sport": "NFL",
