@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T08:21:46.603Z",
+  "generatedAt": "2026-12-18T15:45:22.041Z",
   "sources": {
     "nflNextGame": "The Odds API (h2h)",
     "nflFutures": "ESPN futures (auto-discovered; de-vigged)",
@@ -59,7 +59,7 @@
     {
       "sport": "NFL",
       "team": "NEW YORK GIANTS",
-      "impliedNextGameWinProb": 0.29203811865969875
+      "impliedNextGameWinProb": 0.29141104294478526
     },
     {
       "sport": "NFL",
@@ -74,7 +74,7 @@
     {
       "sport": "NFL",
       "team": "MIAMI DOLPHINS",
-      "impliedNextGameWinProb": 0.3626152249557414
+      "impliedNextGameWinProb": 0.36388670338316287
     },
     {
       "sport": "NFL",
@@ -144,12 +144,12 @@
     {
       "sport": "NFL",
       "team": "DETROIT LIONS",
-      "impliedNextGameWinProb": 0.7079618813403012
+      "impliedNextGameWinProb": 0.7085889570552146
     },
     {
       "sport": "NFL",
       "team": "KANSAS CITY CHIEFS",
-      "impliedNextGameWinProb": 0.8235733360333108
+      "impliedNextGameWinProb": 0.8236081979227211
     },
     {
       "sport": "NFL",
@@ -159,7 +159,7 @@
     {
       "sport": "NFL",
       "team": "LOS ANGELES CHARGERS",
-      "impliedNextGameWinProb": 0.6373847750442585
+      "impliedNextGameWinProb": 0.6361132966168371
     }
   ],
   "nflFutures": {
@@ -264,13 +264,7 @@
     "NFL HOME": 1,
     "FOOTBALL": 26,
     "BACK": 1,
-    "SEATTLE SEAHAWKS": 25,
-    "KANSAS CITY CHIEFS": 20,
-    "BALTIMORE RAVENS": 19,
-    "PHILADELPHIA EAGLES": 22,
-    "GREEN BAY PACKERS": 21,
-    "LOS ANGELES RAMS": 18,
-    "FOUR TEAMS": 17,
-    "NEW ENGLAND PATRIOTS": 221
+    "AFFILIATE DISCLOSURE": 15,
+    "PREDICTION MARKET APPS": 221
   }
 }
