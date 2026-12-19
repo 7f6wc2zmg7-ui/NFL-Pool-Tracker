@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T17:00:39.504Z",
+  "generatedAt": "2026-12-19T20:15:40.563Z",
   "sources": {
     "nflNextGame": "The Odds API (h2h)",
     "nflFutures": "ESPN futures (auto-discovered; de-vigged)",
@@ -44,7 +44,7 @@
     {
       "sport": "NFL",
       "team": "BALTIMORE RAVENS",
-      "impliedNextGameWinProb": 0.5407232105252603
+      "impliedNextGameWinProb": 0.5419083816763353
     },
     {
       "sport": "NFL",
@@ -59,12 +59,12 @@
     {
       "sport": "NFL",
       "team": "NEW YORK GIANTS",
-      "impliedNextGameWinProb": 0.29203811865969875
+      "impliedNextGameWinProb": 0.2930596042920052
     },
     {
       "sport": "NFL",
       "team": "CLEVELAND BROWNS",
-      "impliedNextGameWinProb": 0.4592767894747398
+      "impliedNextGameWinProb": 0.45809161832366474
     },
     {
       "sport": "NFL",
@@ -74,7 +74,7 @@
     {
       "sport": "NFL",
       "team": "MIAMI DOLPHINS",
-      "impliedNextGameWinProb": 0.3681662295743393
+      "impliedNextGameWinProb": 0.36947689182326054
     },
     {
       "sport": "NFL",
@@ -114,7 +114,7 @@
     {
       "sport": "NFL",
       "team": "NEW YORK JETS",
-      "impliedNextGameWinProb": 0.5571763480072937
+      "impliedNextGameWinProb": 0.5552803422652556
     },
     {
       "sport": "NFL",
@@ -144,27 +144,27 @@
     {
       "sport": "NFL",
       "team": "DETROIT LIONS",
-      "impliedNextGameWinProb": 0.7079618813403012
+      "impliedNextGameWinProb": 0.7069403957079948
     },
     {
       "sport": "NFL",
       "team": "KANSAS CITY CHIEFS",
-      "impliedNextGameWinProb": 0.44282365199270646
+      "impliedNextGameWinProb": 0.44471965773474437
     },
     {
       "sport": "NFL",
       "team": "NEW ENGLAND PATRIOTS",
-      "impliedNextGameWinProb": 0.44282365199270646
+      "impliedNextGameWinProb": 0.44471965773474437
     },
     {
       "sport": "NFL",
       "team": "LOS ANGELES CHARGERS",
-      "impliedNextGameWinProb": 0.6318337704256606
+      "impliedNextGameWinProb": 0.6305231081767394
     },
     {
       "sport": "NFL",
       "team": "SAN FRANCISCO 49ERS",
-      "impliedNextGameWinProb": 0.5571763480072937
+      "impliedNextGameWinProb": 0.5552803422652556
     }
   ],
   "nflFutures": {
@@ -184,7 +184,7 @@
     },
     "JACKSONVILLE JAGUARS": {
       "sb": 0.07501003019085278,
-      "div": 0.9684473601999376
+      "div": 0.9760355499127122
     },
     "CINCINNATI BENGALS": {
       "sb": 0.07174872453038092,
@@ -242,7 +242,7 @@
     },
     "HOUSTON TEXANS": {
       "sb": 0.0020576317508712734,
-      "div": 0.03155263980006248
+      "div": 0.023964450087287734
     },
     "DALLAS COWBOYS": {
       "sb": 0.0016469268105776059,
