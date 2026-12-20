@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T08:04:56.765Z",
+  "generatedAt": "2026-12-20T14:30:35.043Z",
   "sources": {
     "nflNextGame": "The Odds API (h2h)",
     "nflFutures": "ESPN futures (auto-discovered; de-vigged)",
@@ -114,7 +114,7 @@
     {
       "sport": "NFL",
       "team": "DENVER BRONCOS",
-      "impliedNextGameWinProb": 0.41368875152919965
+      "impliedNextGameWinProb": 0.4176257809930944
     },
     {
       "sport": "NFL",
@@ -149,7 +149,7 @@
     {
       "sport": "NFL",
       "team": "BUFFALO BILLS",
-      "impliedNextGameWinProb": 0.5863112484708004
+      "impliedNextGameWinProb": 0.5823742190069057
     },
     {
       "sport": "NFL",
