@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T23:52:18.906Z",
+  "generatedAt": "2026-12-23T05:57:17.922Z",
   "sources": {
     "nflNextGame": "The Odds API (h2h)",
     "nflFutures": "ESPN futures (auto-discovered; de-vigged)",
@@ -14,7 +14,7 @@
     {
       "sport": "NFL",
       "team": "HOUSTON TEXANS",
-      "impliedNextGameWinProb": 0.3431798436142485
+      "impliedNextGameWinProb": 0.3420481888710252
     },
     {
       "sport": "NFL",
@@ -24,7 +24,7 @@
     {
       "sport": "NFL",
       "team": "GREEN BAY PACKERS",
-      "impliedNextGameWinProb": 0.6568201563857515
+      "impliedNextGameWinProb": 0.6579518111289748
     },
     {
       "sport": "NFL",
@@ -44,7 +44,7 @@
     {
       "sport": "NFL",
       "team": "LOS ANGELES RAMS",
-      "impliedNextGameWinProb": 0.6556812592228234
+      "impliedNextGameWinProb": 0.6568201563857515
     },
     {
       "sport": "NFL",
@@ -84,7 +84,7 @@
     {
       "sport": "NFL",
       "team": "TAMPA BAY BUCCANEERS",
-      "impliedNextGameWinProb": 0.34431874077717656
+      "impliedNextGameWinProb": 0.3431798436142485
     },
     {
       "sport": "NFL",
