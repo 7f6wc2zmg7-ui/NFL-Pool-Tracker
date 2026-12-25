@@ -1,21 +1,11 @@
 {
-  "generatedAt": "2026-12-25T01:23:03.469Z",
+  "generatedAt": "2026-12-25T08:58:43.835Z",
   "sources": {
     "nflNextGame": "The Odds API (h2h)",
     "nflFutures": "ESPN futures (auto-discovered; de-vigged)",
     "nflCurrentOU": "Covers.com win totals (scraped HTML)"
   },
   "nflNextGame": [
-    {
-      "sport": "NFL",
-      "team": "PHILADELPHIA EAGLES",
-      "impliedNextGameWinProb": 0.10118265440210249
-    },
-    {
-      "sport": "NFL",
-      "team": "HOUSTON TEXANS",
-      "impliedNextGameWinProb": 0.3409237102791715
-    },
     {
       "sport": "NFL",
       "team": "CHICAGO BEARS",
@@ -144,12 +134,12 @@
     {
       "sport": "NFL",
       "team": "SAN FRANCISCO 49ERS",
-      "impliedNextGameWinProb": 0.8988173455978975
+      "impliedNextGameWinProb": 0.9084507042253522
     },
     {
       "sport": "NFL",
       "team": "DALLAS COWBOYS",
-      "impliedNextGameWinProb": 0.5689275974311604
+      "impliedNextGameWinProb": 0.5696140522761468
     },
     {
       "sport": "NFL",
@@ -164,7 +154,17 @@
     {
       "sport": "NFL",
       "team": "NEW YORK GIANTS",
-      "impliedNextGameWinProb": 0.43107240256883966
+      "impliedNextGameWinProb": 0.4303859477238532
+    },
+    {
+      "sport": "NFL",
+      "team": "PHILADELPHIA EAGLES",
+      "impliedNextGameWinProb": 0.09154929577464789
+    },
+    {
+      "sport": "NFL",
+      "team": "HOUSTON TEXANS",
+      "impliedNextGameWinProb": 0.3409237102791715
     }
   ],
   "nflFutures": {
