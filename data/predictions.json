@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T08:58:43.835Z",
+  "generatedAt": "2026-12-25T16:33:22.671Z",
   "sources": {
     "nflNextGame": "The Odds API (h2h)",
     "nflFutures": "ESPN futures (auto-discovered; de-vigged)",
@@ -9,12 +9,12 @@
     {
       "sport": "NFL",
       "team": "CHICAGO BEARS",
-      "impliedNextGameWinProb": 0.618786629042761
+      "impliedNextGameWinProb": 0.617381798305548
     },
     {
       "sport": "NFL",
       "team": "GREEN BAY PACKERS",
-      "impliedNextGameWinProb": 0.6590762897208285
+      "impliedNextGameWinProb": 0.6582776333039609
     },
     {
       "sport": "NFL",
@@ -64,7 +64,7 @@
     {
       "sport": "NFL",
       "team": "ARIZONA CARDINALS",
-      "impliedNextGameWinProb": 0.4040310934955603
+      "impliedNextGameWinProb": 0.40504535583927553
     },
     {
       "sport": "NFL",
@@ -119,7 +119,7 @@
     {
       "sport": "NFL",
       "team": "LAS VEGAS RAIDERS",
-      "impliedNextGameWinProb": 0.5959689065044398
+      "impliedNextGameWinProb": 0.5949546441607244
     },
     {
       "sport": "NFL",
@@ -149,7 +149,7 @@
     {
       "sport": "NFL",
       "team": "DETROIT LIONS",
-      "impliedNextGameWinProb": 0.381213370957239
+      "impliedNextGameWinProb": 0.382618201694452
     },
     {
       "sport": "NFL",
@@ -164,7 +164,7 @@
     {
       "sport": "NFL",
       "team": "HOUSTON TEXANS",
-      "impliedNextGameWinProb": 0.3409237102791715
+      "impliedNextGameWinProb": 0.34172236669603906
     }
   ],
   "nflFutures": {
@@ -237,7 +237,6 @@
     "NFL HOME": 1,
     "FOOTBALL": 26,
     "BACK": 1,
-    "AFFILIATE DISCLOSURE": 16,
-    "PREDICTION MARKET APPS": 221
+    "AFFILIATE DISCLOSURE": 221
   }
 }
