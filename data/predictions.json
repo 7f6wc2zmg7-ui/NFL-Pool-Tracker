@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T09:52:39.981Z",
+  "generatedAt": "2026-12-26T16:20:04.999Z",
   "sources": {
     "nflNextGame": "The Odds API (h2h)",
     "nflFutures": "ESPN futures (auto-discovered; de-vigged)",
@@ -237,6 +237,7 @@
     "NFL HOME": 1,
     "FOOTBALL": 26,
     "BACK": 1,
-    "AFFILIATE DISCLOSURE": 221
+    "AFFILIATE DISCLOSURE": 16,
+    "PREDICTION MARKET APPS": 221
   }
 }
