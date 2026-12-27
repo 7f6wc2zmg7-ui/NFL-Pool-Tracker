@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T07:09:27.281Z",
+  "generatedAt": "2026-12-27T14:31:06.285Z",
   "sources": {
     "nflNextGame": "The Odds API (h2h)",
     "nflFutures": "ESPN futures (auto-discovered; de-vigged)",
@@ -29,7 +29,7 @@
     {
       "sport": "NFL",
       "team": "BALTIMORE RAVENS",
-      "impliedNextGameWinProb": 0.25912894636744005
+      "impliedNextGameWinProb": 0.2589982634670207
     },
     {
       "sport": "NFL",
@@ -109,7 +109,7 @@
     {
       "sport": "NFL",
       "team": "CINCINNATI BENGALS",
-      "impliedNextGameWinProb": 0.7408710536325599
+      "impliedNextGameWinProb": 0.7410017365329794
     },
     {
       "sport": "NFL",
@@ -236,7 +236,7 @@
     "NFL HOME": 1,
     "FOOTBALL": 26,
     "BACK": 1,
-    "AFFILIATE DISCLOSURE": 16,
+    "AFFILIATE DISCLOSURE": 27,
     "PREDICTION MARKET APPS": 221
   }
 }
