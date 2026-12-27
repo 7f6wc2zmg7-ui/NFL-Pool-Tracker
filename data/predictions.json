@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T20:51:46.514Z",
+  "generatedAt": "2026-12-27T00:42:47.602Z",
   "sources": {
     "nflNextGame": "The Odds API (h2h)",
     "nflFutures": "ESPN futures (auto-discovered; de-vigged)",
@@ -8,23 +8,13 @@
   "nflNextGame": [
     {
       "sport": "NFL",
-      "team": "INDIANAPOLIS COLTS",
-      "impliedNextGameWinProb": 0.31107625333768074
-    },
-    {
-      "sport": "NFL",
-      "team": "CINCINNATI BENGALS",
-      "impliedNextGameWinProb": 0.7353017932371473
-    },
-    {
-      "sport": "NFL",
       "team": "MINNESOTA VIKINGS",
       "impliedNextGameWinProb": 0.6452079734839644
     },
     {
       "sport": "NFL",
       "team": "WASHINGTON COMMANDERS",
-      "impliedNextGameWinProb": 0.21845651286239282
+      "impliedNextGameWinProb": 0.22204142513305533
     },
     {
       "sport": "NFL",
@@ -44,22 +34,22 @@
     {
       "sport": "NFL",
       "team": "TAMPA BAY BUCCANEERS",
-      "impliedNextGameWinProb": 0.37212536375576216
+      "impliedNextGameWinProb": 0.37122194962171323
     },
     {
       "sport": "NFL",
       "team": "BALTIMORE RAVENS",
-      "impliedNextGameWinProb": 0.2646982067628528
+      "impliedNextGameWinProb": 0.5873540887268991
     },
     {
       "sport": "NFL",
       "team": "CLEVELAND BROWNS",
-      "impliedNextGameWinProb": 0.6889237466623193
+      "impliedNextGameWinProb": 0.4126459112731009
     },
     {
       "sport": "NFL",
       "team": "PITTSBURGH STEELERS",
-      "impliedNextGameWinProb": 0.5552803422652556
+      "impliedNextGameWinProb": 0.55603641247575
     },
     {
       "sport": "NFL",
@@ -69,12 +59,12 @@
     {
       "sport": "NFL",
       "team": "MIAMI DOLPHINS",
-      "impliedNextGameWinProb": 0.09610983981693363
+      "impliedNextGameWinProb": 0.09617612977983778
     },
     {
       "sport": "NFL",
       "team": "LOS ANGELES CHARGERS",
-      "impliedNextGameWinProb": 0.2165543792107796
+      "impliedNextGameWinProb": 0.2170088212676697
     },
     {
       "sport": "NFL",
@@ -94,12 +84,12 @@
     {
       "sport": "NFL",
       "team": "TENNESSEE TITANS",
-      "impliedNextGameWinProb": 0.44471965773474437
+      "impliedNextGameWinProb": 0.44396358752425014
     },
     {
       "sport": "NFL",
       "team": "KANSAS CITY CHIEFS",
-      "impliedNextGameWinProb": 0.7834456207892204
+      "impliedNextGameWinProb": 0.7829911787323303
     },
     {
       "sport": "NFL",
@@ -114,12 +104,12 @@
     {
       "sport": "NFL",
       "team": "JACKSONVILLE JAGUARS",
-      "impliedNextGameWinProb": 0.7815434871376071
+      "impliedNextGameWinProb": 0.7779585748669446
     },
     {
       "sport": "NFL",
       "team": "DETROIT LIONS",
-      "impliedNextGameWinProb": 0.382618201694452
+      "impliedNextGameWinProb": 0.38167938931297707
     },
     {
       "sport": "NFL",
@@ -129,7 +119,7 @@
     {
       "sport": "NFL",
       "team": "BUFFALO BILLS",
-      "impliedNextGameWinProb": 0.9038901601830663
+      "impliedNextGameWinProb": 0.9038238702201622
     },
     {
       "sport": "NFL",
@@ -139,7 +129,7 @@
     {
       "sport": "NFL",
       "team": "LOS ANGELES RAMS",
-      "impliedNextGameWinProb": 0.6278746362442379
+      "impliedNextGameWinProb": 0.6287780503782867
     },
     {
       "sport": "NFL",
@@ -149,7 +139,7 @@
     {
       "sport": "NFL",
       "team": "CHICAGO BEARS",
-      "impliedNextGameWinProb": 0.617381798305548
+      "impliedNextGameWinProb": 0.6183206106870229
     },
     {
       "sport": "NFL",
@@ -190,7 +180,7 @@
     },
     "CINCINNATI BENGALS": {
       "sb": 0.05689526741907971,
-      "div": 0.6881606765327695
+      "div": 0.7555125725338491
     },
     "DETROIT LIONS": {
       "sb": 0.047412722849233084,
@@ -216,11 +206,11 @@
     },
     "CLEVELAND BROWNS": {
       "sb": 0.008449792190952432,
-      "div": 0.1638477801268499
+      "div": 0.14390715667311413
     },
     "PITTSBURGH STEELERS": {
       "sb": 0.0076885496512269875,
-      "div": 0.14799154334038053
+      "div": 0.10058027079303675
     },
     "GREEN BAY PACKERS": {
       "sb": 0.0034001155828135283
